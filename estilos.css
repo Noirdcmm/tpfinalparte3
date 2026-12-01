@@ -1,0 +1,192 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    background-color: black;
+    margin: 0;
+    scroll-behavior: smooth;
+}
+
+.window {
+    background-image: url(/img/FondoT2.jpg);
+    background-attachment: fixed; 
+    background-repeat: no-repeat;
+    background-position: center center; 
+    background-size: cover;
+    opacity: 10;
+    display: flex;
+    flex-direction: column;
+    border-radius: 5px;
+    margin: 15px 125px 15px 125px;
+    scroll-margin-top: 135px;
+}
+header .window {
+    margin: 0;
+}
+.window-pane {
+    flex: 1;
+    overflow: auto;
+}
+
+html {
+    scroll-behavior: smooth;
+    background-color: black;
+}
+
+.btn {
+    width: clamp(90px, 20vw, 160px);
+    height: clamp(28px, 5vh, 40px);
+    font-size: clamp(12px, 1.8vw, 16px);
+}
+.btn:hover{
+    color: brown;
+}
+
+a.btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    color: inherit;
+}
+
+header {
+    background-color: black;
+    position: sticky;
+    top: 0;
+    width: 100%;
+    padding: 0px 16px 0px 16px;
+}
+
+main {
+    margin-top: 0px;
+    background-color: black;
+    overflow: auto;
+}
+
+.details-bar {
+
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: flex-start;
+    align-items: center;
+    gap: 4px;
+    padding: 15px 15px;
+}
+
+.details-bar .btn {
+    width: auto;
+    padding: 0 16px;
+}
+
+footer {
+    padding: 5px;
+    background-color: black;
+    text-align: center;
+}
+
+.dialog-responsive {
+    margin: 1rem auto;
+}
+
+.dialog-responsive h1 {
+    font-size: clamp(1rem, 4vw, 1.5rem);
+}
+
+.dialog-responsive p {
+    font-size: clamp(0.85rem, 2.5vw, 1rem);
+}
+
+.galeria {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    
+}
+
+.galeria img {
+    flex: 1 1 200px;
+    min-width: 0;
+    max-width: 100%;
+    height: auto;
+    border-radius: 20px;
+    padding: 5px;
+}
+
+.dialogos {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 1rem;
+    padding: 1rem;
+}
+
+.dialogo-lado {
+    flex: 1 1 30rem;
+    max-width: 50rem;
+    min-width: 0;
+}
+
+.integrantes-lista {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    gap: 16px;
+    padding: 16px;
+}
+
+.integrantes-lista h2 {
+    flex: 1 1 250px;
+    min-width: 0;
+    margin: 0;
+    text-align: center;
+}
+
+.centro-boton {
+    display: flex;
+    justify-content: center;
+    padding: 1rem;
+}
+
+.centro-boton .btn {
+    width: clamp(160px, 40vw, 320px);
+    height: clamp(48px, 8vh, 80px);
+    font-size: clamp(16px, 3vw, 28px);
+}
+
+dialog.sd[open] {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+dialog.sd .sd-head {
+    position: absolute;
+    top: 1rem;
+    left: 1rem;
+    right: 1rem;
+}
+
+#bloques {
+    width: min(90%, 750px);
+    margin: 25px auto;
+}
+
+.dialog-text {
+    color: white;
+    padding: 5px 25px 5px 25px;
+}
+
+.standard-dialog{
+    background-image: url(/img/FondoT.jpg);
+    background-repeat: no-repeat;
+    background-attachment: fixed; 
+    background-position: center center; 
+    background-size: cover;
+    border-radius: 12px;
+}
+
+p{
+    color: white;
+}

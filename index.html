@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <title>TP Final parte 3</title>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="https://unpkg.com/@sakun/system.css" />
+    <link rel="stylesheet" href="estilos.css" />
+</head>
+
+<body>
+    <header>
+        <!-- navegacion -->
+        <div class="window">
+            <div class="title-bar">
+                <h1 class="title">TP Final parte 3</h1>
+            </div>
+            <div class="details-bar">
+                <span><a href="#top" class="btn">introducción</a></span>
+                <span><a href="#aventura" class="btn">Aventura</a></span>
+                <span><a href="#juego" class="btn">Minijuego</a></span>
+                <span><a href="#integrantes" class="btn">Integrantes</a></span>
+            </div>
+        </div>
+    </header>
+    <main>
+        <!-- Primera pantalla -->
+        <div class="window" id="introduccion">
+            <div class="title-bar">
+                <h1 class="title">Introducción</h1>
+            </div>
+            <div class="separator"></div>
+
+            <div class="window-pane">
+                <h2>“Sonríe Detective”</h2>
+                <div class="standard-dialog center dialog-responsive">
+                    <p class="dialog-text"> Es un proyecto desarrollado para la materia de Programación Para Medios
+                        Interactivos Orientado a Tecnologías Web (PMIW) 2026, que se centró en la elaboración de una
+                        aventura gráfica narrativa o mejor conocida como una novela visual y un minijuego
+                        correspondiente para la misma ajustándose a la temática trabajada.</p>
+                </div>
+                <div class="galeria">
+                    <img src="img/imagen2.webp" alt="Imagen de la referencia de Criminal Minds">
+                    <img src="img/imagen3.webp" alt="Imagen de la referencia estetica">
+                    <img src="img/imagen4.webp" alt="Imagen de la referencia del Death Spiral">
+                </div>
+                <div class="dialogos">
+                    <div class="standard-dialog dialogo-lado">
+                        <h1 class="dialog-text">Desarrollo</h1>
+                        <p class="dialog-text">Para su desarrollo se usó la temática “Thriller / Policial / Detective”,
+                            previamente se hizo una investigación y búsqueda de referencias para el proyecto. Nos
+                            interesó mucho la propuesta visual del videojuego “Milk inside a bag of milk inside a bag of
+                            milk” con los escenarios de estética pixel / baja resolución, la cual estaríamos tratando de
+                            replicar a nuestra manera. Para la historia agarramos fragmentos de un caso de 4chan y de un
+                            capítulo de la serie Criminal Minds.
+                            A partir de ello se elaboró un diagrama de flujo para el desarrollo de la historia y sus
+                            rutas, posterior a eso se comenzó a programar las pantallas y la lógica de cada cosa
+                            culminando con la implementación del sonido.
+                            Finalmente para el minijuego había muchas propuestas en las que basarnos para su elaboración
+                            pero hubo una que nos llamó la atención, la referencia se llamaba Death Spiral, un minijuego
+                            de bosses que tiene un sistema de “combate” simple pero creativo.
+                        </p>
+                    </div>
+                    <div class="standard-dialog dialogo-lado">
+                        <h1 class="dialog-text">Aventura Gráfica Interactiva</h1>
+                        <p class="dialog-text">Un detective a sueldo descubre un misterioso foro de internet con una
+                            publicación de un sujeto que afirma tener un “premio” donde en las imágenes adjuntadas se
+                            puede notar a un rincón un pedazo de brazo humano, algo demasiado inquietante. A partir de
+                            aquí el rumbo de la historia está en vuestras manos, el detective puede tanto informar a la
+                            policía como iniciar una investigación por sí mismo.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Segunda pantalla -->
+        <div class="window" id="aventura">
+            <div class="title-bar">
+                <h1 class="title">Aventura</h1>
+            </div>
+            <div class="separator"></div>
+            <div class="standard-dialog center dialog-responsive" id="bloques">
+                <p class="dialog-text">En esta historia debes elegir con cuidado tus decisiones para poder llegar al
+                    final a salvo y detener a tu asechante.</p>
+            </div>
+            <div class="centro-boton">
+                <button class="btn" data-sketch="tpfinalparte1/index.html" data-title="Minijuego">Acceso a la
+                    aventura</button>
+            </div>
+        </div>
+
+        <!-- Tercera pantalla -->
+        <div class="window" id="juego">
+            <div class="title-bar">
+                <h1 class="title">Minijuego</h1>
+            </div>
+            <div class="separator"></div>
+            <div class="standard-dialog center dialog-responsive" id="bloques">
+                <p class="dialog-text">Para una sección de la historia incluimos el siguiente minijuego donde debes
+                    asegurarte de derrotar al oponente y lograr sobrevivir a la situación.</p>
+            </div>
+            <div class="centro-boton">
+                <button class="btn" data-sketch="tpfinalparte2/index.html" data-title="Minijuego">Acceso al
+                    minijuego</button>
+            </div>
+        </div>
+
+        <!-- Cuarta pantalla -->
+        <div class="window" id="integrantes">
+            <div class="title-bar">
+                <h1 class="title">Integrantes</h1>
+            </div>
+            <div class="separator"></div>
+            <div class="integrantes-lista">
+                <h4>Males Dylan - Alumno de Licenciatura en Diseño Multimedia</h4>
+                <h4>Liguori Lucas - Alumno de Licenciatura en Diseño Multimedia</h4>
+            </div>
+        </div>
+    </main>
+    <footer>
+        <p>Programación para Medios Interactivos Orientado a Tecnologías Web</p>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/gh/entorno3/sketch-dialog@2.0.0/sketch-dialog.js"></script>
+</body>
+
+</html>
