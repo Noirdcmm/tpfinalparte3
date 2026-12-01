@@ -9,7 +9,7 @@ body {
 }
 
 .window {
-    background-image: url(../img/FondoT2.jpg);
+    background-image: url(img/FondoT2.jpg);
     background-attachment: fixed; 
     background-repeat: no-repeat;
     background-position: center center; 
@@ -179,7 +179,7 @@ dialog.sd .sd-head {
 }
 
 .standard-dialog{
-    background-image: url(../img/FondoT.jpg);
+    background-image: url(img/FondoT.jpg);
     background-repeat: no-repeat;
     background-attachment: fixed; 
     background-position: center center; 
